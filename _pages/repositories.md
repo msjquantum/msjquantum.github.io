@@ -3,7 +3,7 @@ layout: page
 permalink: /repositories/
 title: repositories
 description: Open-source code and GitHub profile.
-nav: true
+nav: false
 nav_order: 4
 ---
 

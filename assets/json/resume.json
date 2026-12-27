@@ -52,7 +52,7 @@
       "summary": "Directing the group's research on theoretical quantum computing and diamond NV-center hardware (E14 – TV-GU).",
       "highlights": [
         "Leading quantum computing scientist at Goethe University Frankfurt",
-        "Principal Investigator for the BMFTR-funded project TruQuaC (Trustworthy Quantum Control and Communication; €778k own funding / €3.06M total)",
+        "Principal Investigator for the BMFTR-funded project TruQuaC (Trustworthy Quantum Control and Communication)",
         "Administrator of Hesse's first quantum computer, \"Baby Diamond\"",
         "Research staff representative on the Board of Directors committee of the Computer Science Faculty (since Jun 2025)"
       ]
@@ -153,10 +153,31 @@
   ],
   "publications": [
     {
+      "name": "Extending the computational reach of Quantum Annealing using Reverse Annealing",
+      "publisher": "arXiv:2607.02146",
+      "releaseDate": "2026",
+      "url": "https://arxiv.org/abs/2607.02146",
+      "summary": "L. J. Menger, T. Lippert, M. S. Jattana."
+    },
+    {
+      "name": "Improved State Readout in NV Centers using Regression Models and Rabi Driving",
+      "publisher": "arXiv:2606.23454",
+      "releaseDate": "2026",
+      "url": "https://arxiv.org/abs/2606.23454",
+      "summary": "F. Haltenberger, M. S. Jattana."
+    },
+    {
+      "name": "A Critical Assessment of the Sample-Based Quantum Diagonalization for Heisenberg and Hubbard Models",
+      "publisher": "arXiv:2605.02494",
+      "releaseDate": "2026",
+      "url": "https://arxiv.org/abs/2605.02494",
+      "summary": "C. Gaberle, M. S. Jattana."
+    },
+    {
       "name": "Predictive tracking of the NV center based on external temperature sensors",
-      "publisher": "Applied Physics Letters 127(22)",
+      "publisher": "Applied Physics Letters 127(22), 224002",
       "releaseDate": "2025",
-      "url": "https://arxiv.org/abs/2506.20348",
+      "url": "https://doi.org/10.1063/5.0292034",
       "summary": "M. S. Jattana, T. Lippert."
     },
     {
@@ -170,7 +191,7 @@
       "name": "Quantum annealer accelerates the variational quantum eigensolver in a triple-hybrid algorithm",
       "publisher": "Physica Scripta 99(9), 095117",
       "releaseDate": "2024",
-      "url": "https://scholar.google.com/citations?user=8J5FbdsAAAAJ",
+      "url": "https://doi.org/10.1088/1402-4896/ad6aea",
       "summary": "M. S. Jattana."
     },
     {
@@ -191,7 +212,7 @@
   "projects": [
     {
       "name": "TruQuaC – Trustworthy Quantum Control & Communication",
-      "summary": "BMFTR-funded collaborative project (4 partners; €778,000 own funding, €3,060,436 total) developing a secure and robust platform to operate distributed quantum nodes within communication networks.",
+      "summary": "BMFTR-funded collaborative project (4 partners) developing a secure and robust platform to operate distributed quantum nodes within communication networks.",
       "highlights": ["Principal Investigator", "Distributed NV-center quantum computing"],
       "startDate": "2026-07",
       "endDate": "2029-05"
